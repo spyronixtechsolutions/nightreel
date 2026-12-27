@@ -6,10 +6,8 @@ You sign in with your own Telegram account and pick the channels to show. The ap
 
 ## Install
 
-There is no download yet. When there is, it will be under **Releases**:
-
-- `Nightreel-phone.apk` for phones
-- `Nightreel.apk` for Android TV
+- Phones: [Nightreel-phone.apk](https://github.com/spyronixtechsolutions/nightreel/releases/latest/download/Nightreel-phone.apk)
+- Android TV: [Nightreel.apk](https://github.com/spyronixtechsolutions/nightreel/releases/latest/download/Nightreel.apk)
 
 Needs Android 8 or newer. Android asks once whether it may install apps from this source.
 
